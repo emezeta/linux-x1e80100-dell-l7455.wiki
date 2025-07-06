@@ -1,10 +1,10 @@
- linux-x1e80100-dell-l7455 wiki!
+# Task progress reports x1e80100 Dell Latitude 7455 #
 
-Achieved minimal boot success! 
+### Achieved minimal boot success! 
 
-• ubuntu-qcom-x1e-6.16.0-rc4-jg-0 + custom initrd 
-• Current state: BusyBox shell loads but can't take TTY control (initerte prompt)
-• Screenshot & logs: https://ibb.co/YgMFLpJ
+* ubuntu-qcom-x1e-6.16.0-rc4-jg-0 + custom initrd 
+* Current state: BusyBox shell loads but can't take TTY control (initerte prompt)
+* [Screenshot & logs] (https://ibb.co/YgMFLpJ):target="_blank"
 
 • Key components:
   - UEFI: Custom GRUB ARM64
