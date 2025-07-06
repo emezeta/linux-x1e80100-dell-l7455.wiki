@@ -4,7 +4,7 @@
 
 * ubuntu-qcom-x1e-6.16.0-rc4-jg-0 + custom initrd 
 * Current state: BusyBox shell loads but can't take TTY control (initerte prompt)
-* [Screenshot & logs] (https://ibb.co/YgMFLpJ):target="_blank"
+* Screenshot & logs: <a href="https://ibb.co/YgMFLpJ" target="_blank" rel="noopener noreferrer"> Capture</a>
 
 • Key components:
   - UEFI: Custom GRUB ARM64
