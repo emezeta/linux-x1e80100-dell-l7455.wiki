@@ -4,7 +4,7 @@ __05-07-2025__
 
 **Minimal boot achieved:** 
   - Kernel [ubuntu-qcom-x1e-6.16.0-rc4-jg-0](https://github.com/jglathe/linux_ms_dev_kit/tree/jg/ubuntu-qcom-x1e-6.16.0-rc4-jg-0) rebuild + custom initrd + BOOTAA64 EFI
-  - Current state: BusyBox shell loads but can't take TTY control (initerte prompt)
+  - Current state: BusyBox shell loads but can't take TTY control (inert prompt)
 - Screenshot: <a href="https://ibb.co/5XRF2QtF" target="_blank" rel="noopener"> see capture</a>
 
 
