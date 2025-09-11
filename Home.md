@@ -37,10 +37,11 @@ __23-07-2025__
 
 _Speaking of the #aarch64-laptops channel. Today, right after joining the channel, I got to witness an interesting exchange...  (“la ñata contra el vidrio”)_
 
-## Summary: Devicetree, Bootloaders & Hardware Management on Qualcomm ARM64 / Linux ##
+## Summary: Devicetree, Bootloaders & Hardware Management on Qualcomm ARM64 / Linux ## 
+_an ai-driven synthesis of web searchs from publications, forums, irc, and related public sources_
 
 ### The Big Picture  
-Discussions covered complex issues around Qualcomm ARM64 device management: DTBs for booting, firmware support, forward/backward compatibility, and interactions with modern boot methods (systemd-boot, efistub, UKI, dtbloader). Power management approaches (PEP, ACPI) also came up. AI-Assisted Synthesis of Web Research (Publications, Forums, IRC, and Related Sources)
+Discussions covered complex issues around Qualcomm ARM64 device management: DTBs for booting, firmware support, forward/backward compatibility, and interactions with modern boot methods (systemd-boot, efistub, UKI, dtbloader). Power management approaches (PEP, ACPI) also came up.
 
 ### Devicetree & Firmware Developments  
 - **Fragmented reality:**  
