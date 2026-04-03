@@ -100,3 +100,6 @@ Just for who wants to dive right in... https://oftc.catirclogs.org/aarch64-lapto
 
 
 Will keep hacking! 💻🔥
+
+
+[«My only friend, the end»](https://github.com/emezeta/linux-x1e80100-dell-l7455/?tab=readme-ov-file#eol-reports-here)
